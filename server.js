@@ -11,6 +11,9 @@ app.use(cors({
 }));
 app.use(express.json());
 
+// Health check
+app.get('/', (req, res) => res.json({ status: 'SafeStep Server is live!', version: '2.0' }));
+
 // Initialize Twilio
 let twilioClient;
 try {
