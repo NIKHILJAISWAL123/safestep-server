@@ -12,7 +12,8 @@ app.use(cors({
 app.use(express.json());
 
 // Health check
-app.get('/', (req, res) => res.json({ status: 'SafeStep Server is live!', version: '2.0' }));
+// Last deploy trigger: 2026-04-03
+app.get('/', (req, res) => res.json({ status: 'SafeStep Server is live!', version: '2.1' }));
 
 // Initialize Twilio
 let twilioClient;
